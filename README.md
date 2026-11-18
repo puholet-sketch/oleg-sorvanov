@@ -2,7 +2,7 @@
 
 Премиальный editorial-сайт: **Next.js + Tailwind + Framer Motion**.
 
-Сайт: https://puholet-sketch.github.io/oleg-sorvanov/
+Сайт: https://sorvanovon.sourcecraft.site/oleg-sorvanov/
 
 ## Дизайн
 

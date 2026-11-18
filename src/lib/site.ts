@@ -220,7 +220,7 @@ export const site = {
         ru: "Методология учёта времени: фикс. бюджет, SLA, план/факт — прозрачность загрузки команд без ручного хаоса.",
         en: "Time-tracking methodology: fixed budget, SLA, plan/fact — team load transparency without manual chaos.",
       },
-      href: "https://puholet-sketch.github.io/pmo-time/",
+      href: "https://sorvanovon.sourcecraft.site/pmo-time/",
       cta: { ru: "Открыть FACT", en: "Open FACT" },
     },
     {
@@ -236,7 +236,7 @@ export const site = {
         ru: "Методология и tooling: конвейер Plan-Fact × Jira, язык контроля ФИО × период, точечные разборы без ручного перебора недель.",
         en: "Methodology and tooling: Plan-Fact × Jira pipeline, person × period control language, targeted reviews.",
       },
-      href: "https://puholet-sketch.github.io/PlanFact/",
+      href: "https://sorvanovon.sourcecraft.site/planfact/",
       cta: { ru: "Открыть демо", en: "Open demo" },
     },
     {
@@ -252,7 +252,7 @@ export const site = {
         ru: "Один интерактивный дайджест: СК, команды, поставки, ТП и матрица PM — без разрозненных таблиц.",
         en: "One interactive digest: insurers, teams, deliveries, support, and PM matrix.",
       },
-      href: "https://puholet-sketch.github.io/virtu-digest-may-2026/",
+      href: "https://sorvanovon.sourcecraft.site/virtu-digest-may-2026/",
       cta: { ru: "Открыть дайджест", en: "Open digest" },
     },
     {
@@ -268,7 +268,7 @@ export const site = {
         ru: "24+ инициативы: релизы, шаблоны БТ, план/факт, Jira Timeline, качество и прозрачная отчётность для руководства.",
         en: "24+ initiatives: releases, BRD templates, plan/fact, Jira Timeline, quality and leadership visibility.",
       },
-      href: "https://puholet-sketch.github.io/stabilization-path/",
+      href: "https://sorvanovon.sourcecraft.site/stabilization-path/",
       cta: { ru: "Открыть PATH", en: "Open PATH" },
     },
     {
@@ -284,7 +284,7 @@ export const site = {
         ru: "Сводка по месячным Excel-выгрузкам PM KPI: топ проектов, маржа, динамика за 7 месяцев.",
         en: "Monthly PM KPI exports: top projects, margin, seven-month trend.",
       },
-      href: "https://puholet-sketch.github.io/virtu-rentabelnost/",
+      href: "https://sorvanovon.sourcecraft.site/virtu-rentabelnost/",
       cta: { ru: "Открыть анализ", en: "Open analysis" },
     },
   ],
@@ -295,7 +295,7 @@ export const site = {
         ru: "Интерактивное досье LEO-группировки: схема телефон→спутник→Земля, ТТХ, финансы, команда, покрытие, плазменные ДУ.",
         en: "Interactive LEO constellation dossier: phone→sat→Earth diagram, specs, finance, team, coverage, plasma thrusters.",
       },
-      href: "https://puholet-sketch.github.io/bureau-1440-rassvet/",
+      href: "https://sorvanovon.sourcecraft.site/bureau-1440-rassvet/",
     },
     {
       title: "Барбершоп",
@@ -303,7 +303,7 @@ export const site = {
         ru: "Модель открытия на 6 мастеров в Москве: обратный счёт к 1 млн чистыми, ОКВЭД, интерьер «Чёрная кость», калькулятор окупаемости.",
         en: "6-chair Moscow barbershop model: reverse P&L to 1M net, OKVED, Black Bone-style CAPEX, payback calculator.",
       },
-      href: "https://puholet-sketch.github.io/barbershop/",
+      href: "https://sorvanovon.sourcecraft.site/barbershop/",
     },
     {
       title: "TopNews",
@@ -311,7 +311,7 @@ export const site = {
         ru: "RSS-агрегатор: 26 тем (IT, спорт, СВО, экология…), автосбор и деплой на Pages.",
         en: "RSS aggregator: 26 topics (IT, sports, SVO, ecology…), auto-collect and Pages deploy.",
       },
-      href: "https://puholet-sketch.github.io/TopNews/",
+      href: "https://sorvanovon.sourcecraft.site/topnews/",
     },
     {
       title: "Событие 2 · ремонт",
@@ -319,7 +319,7 @@ export const site = {
         ru: "ЖК Событие 2 (Василия Ланового, 3): 6 мес. ремонта, мастера, материалы, СБП и шаблоны актов.",
         en: "Sobytie 2 renovation diary: 6 months, contractors, materials, SBP tips, act templates.",
       },
-      href: "https://puholet-sketch.github.io/oleg-sorvanov/remont/",
+      href: "https://sorvanovon.sourcecraft.site/oleg-sorvanov/remont/",
     },
     {
       title: "Homebrew Parts",
@@ -327,7 +327,7 @@ export const site = {
         ru: "Витрина запчастей + интерактивная схема аппарата (дистиллятор / пивоварня): hover по узлу, drill-down, ссылки на SKU.",
         en: "Parts showcase + interactive apparatus map (still / brewery): hotspot hover, drill-down, SKU links.",
       },
-      href: "https://puholet-sketch.github.io/homebrew-parts-showcase/schema.html",
+      href: "https://sorvanovon.sourcecraft.site/homebrew-parts-showcase/schema.html",
     },
     {
       title: "Договор с иностранцем",
@@ -335,7 +335,7 @@ export const site = {
         ru: "Трудовой договор · МВД · инструкция. Готовый пакет к подписанию и публичная инструкция со скачиванием документов.",
         en: "Employment contract · migration notice · playbook. Ready-to-sign pack with document downloads.",
       },
-      href: "https://puholet-sketch.github.io/furik/",
+      href: "https://sorvanovon.sourcecraft.site/furik/",
     },
     {
       title: "Mercedes G 63",
@@ -343,7 +343,7 @@ export const site = {
         ru: "Витрина брендовых аксессуаров для AMG G 63: спрос, каталог, комплекты и стиль Mercedes.",
         en: "Branded accessories storefront for AMG G 63: demand, catalog, kits, Mercedes visual language.",
       },
-      href: "https://puholet-sketch.github.io/MercedesG63/",
+      href: "https://sorvanovon.sourcecraft.site/mercedesg63/",
     },
     {
       title: "Structa",
@@ -351,7 +351,7 @@ export const site = {
         ru: "Интерактивный кадровый реестр: дерево отделов, карточки, Excel/PDF.",
         en: "Interactive org registry: department tree, profiles, Excel/PDF.",
       },
-      href: "https://puholet-sketch.github.io/structa-demo/",
+      href: "https://sorvanovon.sourcecraft.site/structa-demo/",
     },
     {
       title: "ОУД4",
@@ -359,7 +359,7 @@ export const site = {
         ru: "Лендинг по оценке доверия (ГОСТ Р ИСО/МЭК 15408): 8 этапов и пакет документов.",
         en: "Trust evaluation landing (GOST R ISO/IEC 15408): 8 stages and document pack.",
       },
-      href: "https://puholet-sketch.github.io/oud4-consulting/",
+      href: "https://sorvanovon.sourcecraft.site/oud4-consulting/",
     },
     {
       title: "DDX Coach",
@@ -367,7 +367,7 @@ export const site = {
         ru: "Дневник тренировок: план Пн–Пт, вес/повторы, анатомия, прогресс.",
         en: "Training diary: Mon–Fri plan, weight/reps, anatomy, progress.",
       },
-      href: "https://puholet-sketch.github.io/ddx-coach/",
+      href: "https://sorvanovon.sourcecraft.site/ddx-coach/",
     },
     {
       title: "Шлагбаум.Путь",
@@ -375,7 +375,7 @@ export const site = {
         ru: "Гид по установке шлагбаума во дворе Москвы: этапы, чек-листы, АМПП / ЭД.",
         en: "Moscow courtyard barrier guide: stages, checklists, AMPP / Electronic Home.",
       },
-      href: "https://puholet-sketch.github.io/shlagbaum-put/",
+      href: "https://sorvanovon.sourcecraft.site/shlagbaum-put/",
     },
     {
       title: "IntroAI",
@@ -383,7 +383,7 @@ export const site = {
         ru: "Короткий гайд по AI для нетехнарей: старт, практика, Cursor, маршрут на 4 недели.",
         en: "Short AI guide for non-tech people: start, practice, Cursor, 4-week path.",
       },
-      href: "https://puholet-sketch.github.io/IntroAI/",
+      href: "https://sorvanovon.sourcecraft.site/introai/",
     },
   ],
   coffee: {
@@ -392,7 +392,7 @@ export const site = {
       ru: "Кофепоинты · кофе и еда на вынос",
       en: "Coffee points · coffee & takeaway food",
     },
-    href: "https://puholet-sketch.github.io/coffee.friends/",
+    href: "https://sorvanovon.sourcecraft.site/coffee-friends/",
     cta: "coffee.friends →",
     strip: [
       {
@@ -416,7 +416,7 @@ export const site = {
       ru: "Бегущая реклама на вертикальном мониторе: 47 напитков и 14 блюд, автопрокрутка слайдов 9:16, white studio, данные в JSON — для HDMI-плеера или записи MP4.",
       en: "Scrolling signage on a vertical monitor: 47 drinks and 14 food items, 9:16 auto-slides, white studio, JSON-driven — for HDMI player or MP4 loop.",
     },
-    href: "https://puholet-sketch.github.io/coffee-menu/",
+    href: "https://sorvanovon.sourcecraft.site/coffee-menu/",
     cta: { ru: "Открыть доску →", en: "Open board →" },
     stats: [
       { value: "61", label: { ru: "позиций", en: "items" } },
@@ -431,7 +431,7 @@ export const site = {
         ru: "Каталог разборов книг из канала «Книги на миллион» — названия, авторы, краткие выводы.",
         en: "A catalog of book takeaways from the “Books to a Million” channel — titles, authors, short insights.",
       },
-      href: "https://puholet-sketch.github.io/TelegaBoook/",
+      href: "https://sorvanovon.sourcecraft.site/telegaboook/",
     },
     {
       title: { ru: "Семья", en: "Family" },
@@ -453,7 +453,7 @@ export const site = {
         ru: "Турники, брусья, бег. DDX — Планета и дневник DDX Coach.",
         en: "Pull-up bar, parallel bars, running. DDX — Planeta and DDX Coach diary.",
       },
-      href: "https://puholet-sketch.github.io/ddx-coach/",
+      href: "https://sorvanovon.sourcecraft.site/ddx-coach/",
     },
     {
       title: { ru: "Яхтинг", en: "Sailing" },
