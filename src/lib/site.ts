@@ -292,8 +292,8 @@ export const site = {
     {
       title: "Казначейство Лайт",
       text: {
-        ru: "Лайт-казначейство: OCR/LLM счетов, заявки на оплату и платёжные ведомости (self-host). Публичный Pages-лендинг — скоро.",
-        en: "Treasury-lite: invoice OCR/LLM, payment requests and payroll sheets (self-host). Public Pages landing — TBD.",
+        ru: "Лайт-казначейство: OCR/LLM счетов, заявки на оплату и платёжные ведомости (self-host).",
+        en: "Treasury-lite: invoice OCR/LLM, payment requests and payroll sheets (self-host).",
       },
       href: "https://puholet-sketch.github.io/kaznacheystvo-lite/",
     },
@@ -303,7 +303,7 @@ export const site = {
         ru: "CRM и операционка для ремонтной компании: продажи (дизайн → ремонт), производство, объекты на карте.",
         en: "CRM and ops platform for a renovation company: sales (design → remodel), production, site map.",
       },
-      href: "https://puholet-sketch.github.io/samostroy/",
+      href: "https://vzapare.ru/",
     },
     {
       title: "Бюро 1440 · Рассвет",

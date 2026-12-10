@@ -11,6 +11,8 @@
   --muted: #a3a3a3;
   --line: #2a2a2a;
   --accent-fg: #0a0a0a;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-display: "Outfit", "Inter", system-ui, sans-serif;
 }
 
 @theme inline {
