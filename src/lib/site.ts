@@ -290,6 +290,22 @@ export const site = {
   ],
   projects: [
     {
+      title: "Казначейство Лайт",
+      text: {
+        ru: "Лайт-казначейство: OCR/LLM счетов, заявки на оплату и платёжные ведомости (self-host). Публичный Pages-лендинг — скоро.",
+        en: "Treasury-lite: invoice OCR/LLM, payment requests and payroll sheets (self-host). Public Pages landing — TBD.",
+      },
+      href: "https://puholet-sketch.github.io/kaznacheystvo-lite/",
+    },
+    {
+      title: "СамоСтрой",
+      text: {
+        ru: "CRM и операционка для ремонтной компании: продажи (дизайн → ремонт), производство, объекты на карте.",
+        en: "CRM and ops platform for a renovation company: sales (design → remodel), production, site map.",
+      },
+      href: "https://puholet-sketch.github.io/samostroy/",
+    },
+    {
       title: "Бюро 1440 · Рассвет",
       text: {
         ru: "Интерактивное досье LEO-группировки: схема телефон→спутник→Земля, ТТХ, финансы, команда, покрытие, плазменные ДУ.",
